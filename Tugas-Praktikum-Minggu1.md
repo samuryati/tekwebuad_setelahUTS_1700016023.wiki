@@ -27,6 +27,8 @@ a. biodata.php
 </body>
 </html>
 
+![biodata](https://user-images.githubusercontent.com/61130829/84591669-8935eb00-ae6a-11ea-9cf9-a3d238e05d18.PNG)
+
 b. biodata.html
 <html>
 <body>
@@ -47,6 +49,10 @@ Program Studi :
 </FORM>
 </body>
 </html>
+
+![biodatahtml](https://user-images.githubusercontent.com/61130829/84591678-93f08000-ae6a-11ea-9c35-886eada1d3b1.PNG)
+
+![hasil_latihan1](https://user-images.githubusercontent.com/61130829/84591682-a1a60580-ae6a-11ea-9f6d-ea90ba21b68f.PNG)
 
 2. form input dalam file html
 a. formmhs.html
