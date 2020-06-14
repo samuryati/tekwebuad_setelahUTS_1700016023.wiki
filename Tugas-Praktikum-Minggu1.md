@@ -53,7 +53,6 @@ Program Studi :
 ![biodatahtml](https://user-images.githubusercontent.com/61130829/84591678-93f08000-ae6a-11ea-9c35-886eada1d3b1.PNG)
 
 ![hasil_latihan1](https://user-images.githubusercontent.com/61130829/84591682-a1a60580-ae6a-11ea-9f6d-ea90ba21b68f.PNG)
-
 2. form input dalam file html
 a. formmhs.html
 <html>
@@ -82,6 +81,7 @@ a. formmhs.html
 </FORM>
 </body>
 </html>
+![formmhs](https://user-images.githubusercontent.com/61130829/84591693-acf93100-ae6a-11ea-9c11-4237945ada69.PNG)
 
 b. mhs.php
 <html>
@@ -118,3 +118,7 @@ echo "</right>";
 ?>
 </body>
 </html>
+
+![mhsphp](https://user-images.githubusercontent.com/61130829/84591696-b4b8d580-ae6a-11ea-95a3-cf469968601f.PNG)
+
+![hasil_latihan2](https://user-images.githubusercontent.com/61130829/84591706-bc787a00-ae6a-11ea-8265-ef579f43825f.PNG)
