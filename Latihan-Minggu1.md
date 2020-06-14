@@ -1,0 +1,114 @@
+1. form input biodata mahasiswa
+a. biodata.php
+<html>
+<body>
+<?php
+	echo "<right>";
+	echo "<table border>";
+	echo "<tr>";
+	echo "<td>NIM</td>";
+	echo "<td>".$_POST['NIM']."</td>";
+	echo "</tr>";
+	echo "<tr>";
+	echo "<td>NAMA</td>";
+	echo "<td>".$_POST['Nama']."</td>";
+	echo "</tr>";
+	echo "<tr>";
+	echo "<td>Jenis Kelamin</td>";
+	echo "<td>".$_POST['KELAMIN']."</td>";
+	echo "</tr>";
+	echo "<tr>";
+	echo "<td>Program Studi</td>";
+	echo "<td>".$_POST['PRODI']."</td>";
+	echo "</tr>";
+	echo "</table>";
+	echo "</right>";
+?>
+</body>
+</html>
+
+b. biodata.html
+<html>
+<body>
+<FORM ACTION ="biodata.php" method="POST">
+NIM : <INPUT TYPE=TEXT NAME="NIM"> <BR> <BR>
+Nama : <INPUT TYPE=TEXT NAME="Nama"> <BR> <BR>
+Jenis Kelamin : <BR>
+	<INPUT TYPE=RADIO NAME="KELAMIN" VALUE="Laki-laki"> Laki-laki <BR>
+	<INPUT TYPE=RADIO NAME="KELAMIN" VALUE="Perempuan"> Perempuan <BR>
+Program Studi :
+	<SELECT NAME="PRODI" >
+	<OPTION VALUE="FISIKA">FISIKA
+	<OPTION VALUE="BIOLOGI">BIOLOGI
+	<OPTION VALUE="MATEMATIKA">MATEMATIKA
+	<OPTION VALUE="SISTEM INFORMASI">SISTEM INFORMASI
+	</SELECT>
+	<INPUT TYPE=SUBMIT VALUE="Kirim!"><BR>
+</FORM>
+</body>
+</html>
+
+2. form input dalam file html
+a. formmhs.html
+<html>
+<body>
+<FORM ACTION ="mhs.php" method="POST">
+	NIM : <INPUT TYPE=TEXT NAME="NIM"> <BR> <BR>
+	Nama : <INPUT TYPE=TEXT NAME="NAMA"> <BR> <BR>
+	Jenis Kelamin : <BR>
+		<INPUT TYPE=RADIO NAME="KELAMIN" VALUE="Laki-laki"> Laki-laki <BR>
+		<INPUT TYPE=RADIO NAME="KELAMIN" VALUE="Perempuan"> Perempuan <BR>
+	Alamat : <BR>
+		<TEXTAREA NAME="ALAMAT" ROWS=2 COLS=50> </TEXTAREA> <BR>
+	Program Studi :
+		<SELECT NAME="PRODI" >
+		<OPTION VALUE="FISIKA">FISIKA
+		<OPTION VALUE="BIOLOGI">BIOLOGI
+		<OPTION VALUE="MATEMATIKA">MATEMATIKA
+		<OPTION VALUE="SISTEM INFORMASI">SISTEM INFORMASI
+		</SELECT>
+	<BR>
+	Bahasa Pemrograman yang dikuasai : <BR>
+		<INPUT TYPE=CHECKBOX NAME="PEMROGRAMAN" VALUE="PASCAL/DELPHI"> PASCAL/DELPHI <BR>
+		<INPUT TYPE=CHECKBOX NAME="PEMROGRAMAN" VALUE="C/C++"> C/C++ <BR>
+		<INPUT TYPE=CHECKBOX NAME="PEMROGRAMAN" VALUE="Visual Basic"> Visual Basic <BR>
+		<INPUT TYPE=SUBMIT VALUE="Kirim!"><BR>
+</FORM>
+</body>
+</html>
+
+b. mhs.php
+<html>
+<body>
+<?php
+echo "<right>";
+echo "<table border>";
+echo "<tr>";
+echo "<td>NIM</td>";
+echo "<td>".$_POST['NIM']."</td>";
+echo "</tr>";
+echo "<tr>";
+echo "<td>NAMA</td>";
+echo "<td>".$_POST['NAMA']."</td>";
+echo "</tr>";
+echo "<tr>";
+echo "<td>Jenis Kelamin</td>";
+echo "<td>".$_POST['KELAMIN']."</td>";
+echo "</tr>";
+echo "<tr>";
+echo "<td>Alamat</td>";
+echo "<td>".$_POST['ALAMAT']."</td>";
+echo "</tr>";
+echo "<tr>";
+echo "<td>Program Studi</td>";
+echo "<td>".$_POST['PRODI']."</td>";
+echo "</tr>";
+echo "<tr>";
+echo "<td>Bahasa Pemrograman yang dikuasai</td>";
+echo "<td>".$_POST['PEMROGRAMAN']."</td>";
+echo "</tr>";
+echo "</table>";
+echo "</right>";
+?>
+</body>
+</html>
