@@ -53,6 +53,8 @@ Program Studi :
 ![biodatahtml](https://user-images.githubusercontent.com/61130829/84591678-93f08000-ae6a-11ea-9c35-886eada1d3b1.PNG)
 
 ![hasil_latihan1](https://user-images.githubusercontent.com/61130829/84591682-a1a60580-ae6a-11ea-9f6d-ea90ba21b68f.PNG)
+
+
 2. form input dalam file html
 a. formmhs.html
 <html>
